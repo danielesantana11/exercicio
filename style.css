@@ -1,0 +1,56 @@
+/* Fundo geral */
+body {
+    background-color: #e3f2fd; /* azul bem claro */
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Título principal */
+.titulo {
+    font-size: 36px;
+    color: #0d47a1;
+    margin-bottom: 30px;
+}
+
+/* Caixas das atividades */
+.caixa {
+    background-color: white;
+    width: 80%;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+/* Cores diferentes para cada caixa */
+.atividade1 { background-color: #ffebee; }  /* rosa claro */
+.atividade2 { background-color: #e8f5e9; }  /* verde claro */
+.atividade3 { background-color: #fffde7; }  /* amarelo claro */
+.atividade4 { background-color: #e3f2fd; }  /* azul claro */
+.atividade5 { background-color: #f3e5f5; }  /* lilás claro */
+
+/* Títulos das caixas */
+.caixa h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Botões */
+button {
+    background-color: #1976d2;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0d47a1;
+}
+
